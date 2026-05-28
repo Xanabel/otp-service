@@ -1,0 +1,5 @@
+POST http://localhost:8081/api/auth/register?login=test3&password=12345
+
+###
+
+POST http://localhost:8081/api/auth/login?login=test3&password=12345
